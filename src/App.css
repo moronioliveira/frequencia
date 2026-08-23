@@ -1,0 +1,58 @@
+h1{
+  position: absolute ;
+  top: 20px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  color: #fff;
+  z-index: 9;
+}
+
+.container{
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  
+}
+
+.adicionar{
+  height: 100%;
+  flex: 1;
+  background-color: #2563EB;
+  border: 0;
+  font-size: 80px;
+  transition: 0.1s;
+  border-radius: 4px;
+
+}
+
+.adicionar:active{
+  background-color: #1E293B;
+  transform: scale(1.1);
+  color: #fff;
+
+}
+
+.diminuir{
+  height: 100%;
+  flex: 1;
+  background-color: #9F1239;
+  border: 0;
+  font-size: 80px;
+  transition: 0.1s;
+  border-radius: 4px;
+}
+
+.diminuir:active{
+  background-color: #881337;
+  transform: scale(1.1);
+  color: #fff;
+
+}
+
+.contador{
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  font-size: 80px;
+}
