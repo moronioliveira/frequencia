@@ -28,7 +28,7 @@ setContador(
   return(
     <div className='container'>
 
-      <h1>Contador de Frequencia</h1>
+      <h1>Frequencia</h1>
 
       
    <button
