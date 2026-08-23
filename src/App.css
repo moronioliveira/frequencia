@@ -1,11 +1,13 @@
 h1{
   position: absolute ;
-  top: 20px;
+  top: 25px;
   left: 0;
   right: 0;
   text-align: center;
   color: #fff;
   z-index: 9;
+  letter-spacing: 1px;
+  font-size: 45px;
 }
 
 .container{
@@ -18,7 +20,7 @@ h1{
 .adicionar{
   height: 100%;
   flex: 1;
-  background-color: #2563EB;
+  background-image: linear-gradient(to bottom, #020024, #090979, #00D4FF);
   border: 0;
   font-size: 80px;
   transition: 0.1s;
@@ -27,7 +29,6 @@ h1{
 }
 
 .adicionar:active{
-  background-color: #1E293B;
   transform: scale(1.1);
   color: #fff;
 
@@ -36,11 +37,11 @@ h1{
 .diminuir{
   height: 100%;
   flex: 1;
-  background-color: #9F1239;
-  border: 0;
+  background-image: linear-gradient(to bottom, #8C0101, #FD1D1D, #FF7D7D);
   font-size: 80px;
   transition: 0.1s;
   border-radius: 4px;
+  border: 0;
 }
 
 .diminuir:active{
@@ -52,7 +53,7 @@ h1{
 
 .contador{
   position: absolute;
-  top: 50px;
-  right: 20px;
+  top: 5px;
+  right: 4px;
   font-size: 80px;
 }

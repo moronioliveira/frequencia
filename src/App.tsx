@@ -1,9 +1,16 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import './App.css'
 
 function App() {
 
-  const [contador, setContador] = useState<number>(0);
+  const [contador, setContador] = useState<number>(() => {
+  const valorSalvo = localStorage.getItem('contador_frequencia');
+  return valorSalvo !== null ? Number(valorSalvo) : 0;
+});
+
+useEffect(()=> {
+  localStorage.setItem("contador_frequencia", String(contador));
+}, [contador]);
 
   
 
@@ -28,7 +35,7 @@ setContador(
   return(
     <div className='container'>
 
-      <h1>Frequencia</h1>
+      <h1>FREQUENCIA</h1>
 
       
    <button
