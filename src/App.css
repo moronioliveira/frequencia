@@ -20,8 +20,8 @@ h1{
 .adicionar{
   height: 100%;
   flex: 1;
-  background: #04ff00;
-  background: linear-gradient( 90deg, rgba(4, 255, 0, 1) 0%, rgba(0, 255, 106, 1) 50%, rgba(0, 115, 6, 1) 100%);
+ background: #00c717;
+background: linear-gradient(90deg, rgba(0, 199, 23, 1) 0%, rgba(7, 143, 0, 1) 50%, rgba(0, 99, 10, 1) 100%);
   border: 0;
   font-size: 80px;
   transition: 0.1s;
