@@ -20,7 +20,8 @@ h1{
 .adicionar{
   height: 100%;
   flex: 1;
-  background-image: linear-gradient(to bottom, #020024, #090979, #00D4FF);
+  background: #04ff00;
+  background: linear-gradient( 90deg, rgba(4, 255, 0, 1) 0%, rgba(0, 255, 106, 1) 50%, rgba(0, 115, 6, 1) 100%);
   border: 0;
   font-size: 80px;
   transition: 0.1s;
@@ -37,7 +38,8 @@ h1{
 .diminuir{
   height: 100%;
   flex: 1;
-  background-image: linear-gradient(to bottom, #8C0101, #FD1D1D, #FF7D7D);
+  background: #ff0000;
+  background: linear-gradient( 90deg, rgba(255, 0, 0, 1) 0%, rgba(168, 0, 0, 1) 50%, rgba(97, 0, 0, 1) 100%);
   font-size: 80px;
   transition: 0.1s;
   border-radius: 4px;
@@ -53,7 +55,7 @@ h1{
 
 .contador{
   position: absolute;
-  top: 5px;
-  right: 4px;
+  top: 20px;
+  right: 20px;
   font-size: 80px;
 }
