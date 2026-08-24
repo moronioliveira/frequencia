@@ -8,6 +8,7 @@ h1{
   z-index: 9;
   letter-spacing: 1px;
   font-size: 45px;
+  
 }
 
 .container{
@@ -20,8 +21,7 @@ h1{
 .adicionar{
   height: 100%;
   flex: 1;
- background: #00c717;
-background: linear-gradient(90deg, rgba(0, 199, 23, 1) 0%, rgba(7, 143, 0, 1) 50%, rgba(0, 99, 10, 1) 100%);
+  background-color: #00ff11;
   border: 0;
   font-size: 80px;
   transition: 0.1s;
@@ -38,8 +38,7 @@ background: linear-gradient(90deg, rgba(0, 199, 23, 1) 0%, rgba(7, 143, 0, 1) 50
 .diminuir{
   height: 100%;
   flex: 1;
-  background: #ff0000;
-  background: linear-gradient( 90deg, rgba(255, 0, 0, 1) 0%, rgba(168, 0, 0, 1) 50%, rgba(97, 0, 0, 1) 100%);
+  background-color: #ff0000;
   font-size: 80px;
   transition: 0.1s;
   border-radius: 4px;
@@ -47,7 +46,6 @@ background: linear-gradient(90deg, rgba(0, 199, 23, 1) 0%, rgba(7, 143, 0, 1) 50
 }
 
 .diminuir:active{
-  background-color: #881337;
   transform: scale(1.1);
   color: #fff;
 
